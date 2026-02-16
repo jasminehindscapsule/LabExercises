@@ -26,8 +26,8 @@ console.log(divide(5,2))
 
 // Lab 4 Part 2
 
-function helloJasmine(a) {
-    return "Hello " + a;
+function helloPerson(name) {
+    return "Hello " + name;
 }
 
-console.log(helloJasmine("Jasmine"))
+console.log(helloPerson("Jasmine"))
