@@ -1,0 +1,72 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+
+    <title>Module 1 Exercise 3</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        margin: 0;
+      }
+      .container {
+        display: flex;
+        min-height: 100vh;
+        align-items: stretch;
+      }
+      .column {
+        background: lightcoral;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        flex: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="column" id="column1">
+        <h1 id="heading1">Hello</h1>
+        <form>
+          <input type="text" id="textInput" name="textInput" />
+          <input type="submit" id="myButton" style="color:coral" value="Change Me!">
+        </form>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5cxUt5YCxHcFlUgHoJ2hzGfAFoz_Teg4FnA&s" alt="dobby the chihuaua">
+      </div>
+      <div class="column" id="column2">
+        <h1 id="heading2">World</h1>
+        <form>
+          <input type="text" id="textInput2" name="textInput2" />
+          <input type="submit" id="myOtherButton" style="color:coral" value="Change Me!">
+        </form>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-6ReMqP8rV7HGhJIHCXUdPcXdT2h2ESRM7Q&s" alt="dobby 2">
+      </div>
+    </div>
+  </body>
+
+<script>
+    const button1 = document.getElementById("myButton");
+    const heading1 = document.getElementById("heading1");
+    
+    button1.addEventListener("click", () => {
+        event.preventDefault()
+        heading1.textContent = textInput.value;
+        column1.style.backgroundColor = "lightgreen";
+    });
+    
+    const button2 = document.getElementById("myOtherButton");
+    const heading2 = document.getElementById("heading2");
+    
+    button2.addEventListener("click", () => {
+        event.preventDefault()
+        heading2.textContent = textInput2.value;
+        column2.style.backgroundColor = "lightblue";
+    });
+</script>
+
+</html>
